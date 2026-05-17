@@ -1,0 +1,344 @@
+html{
+    scroll-behavior: smooth;
+}
+body{
+    font-family: 'lato', sans-serif;
+    padding: 0;
+    margin: 0;
+}
+
+nav{
+    background-color:#111 ;
+    color: white;
+    padding: 0px 50px;
+
+   
+}
+/*NAV TOP STYLES*/
+.navtop{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.searchbar{
+   display: flex;
+   background-color: gray;
+   padding: 10px;
+   border-radius: 15px;
+   margin-left: 150px;
+}
+.searchbar input{
+   background: transparent;
+   color: white;
+   border: none;
+}
+.searchbar input::placeholder{
+  color: lightgrey;
+  border: none;
+}
+.limitedOffer{
+    font-size: 20px;
+    border-bottom: 2px solid green;
+    cursor: pointer;
+}
+
+/*NAV BOTTOM STYLES*/
+
+.navbottom{
+    display: flex;
+    font-size: 10px;
+    gap: 50px;
+    justify-content: center;
+    cursor: pointer;
+    color: lightgray;
+    padding-bottom: 5px;
+}
+
+.navbottom h2{
+font-weight: 400;
+}
+/*slider*/
+.slider{
+  position: relative;
+  background: url("img/brick.jpg");
+  background-size: cover;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 83%);
+  overflow: hidden;
+}
+.sliderwrapper{
+    display: flex;
+    width: 500vw;
+    margin-left: 20rem;
+    transition:all 1s ease-in-out;
+}
+.slideritem{
+    position: relative;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+ 
+    
+}
+.slideritem img{
+    z-index: 1;
+}
+.sliderbg{
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    position: absolute;
+    left: 7rem;
+    top: 1rem;
+}
+.slidertitle{
+    position: absolute;
+    top: 50px;
+    left: 30rem;
+    color: white;
+    font-weight: 1000;
+    text-align: center;
+    z-index: 1;
+}
+
+.sliderprice{
+    position: absolute;
+    top: 50px;
+    left: 100px;
+    color: rgb(44, 213, 44);
+    font-weight: 400;
+    border: 1px solid  rgb(92, 209, 92);
+    padding: 3px;
+     z-index: 1;
+}
+.buybutn{
+    position: relative;
+    background-color: #111;
+    color: white;
+    border: none;
+    padding: 5px;
+    font-weight: 800;
+    border:1px solid white;
+    right: 3rem;
+    margin-top: 3rem;
+    cursor: pointer;
+}
+.buybutn:hover{
+    background-color: white;
+    color: black;
+ /* sliderBg items*/  
+}
+.slideritem:nth-child(1) .sliderbg{
+background-color: rgb(84, 183, 84);
+}
+.slideritem:nth-child(2) .sliderbg{
+background-color: rebeccapurple;
+}
+.slideritem:nth-child(3) .sliderbg{
+background-color: teal;
+}
+.slideritem:nth-child(4) .sliderbg{
+background-color: cadetblue;
+}
+.slideritem:nth-child(5) .sliderbg{
+background-color: rgb(138, 63, 63);
+}
+/*slider priceitems*/
+.slideritem:nth-child(1) .sliderprice{
+color: rgb(44, 213, 44);
+ border: 1px solid  rgb(92, 209, 92);
+}
+.slideritem:nth-child(2) .sliderprice{
+ color: rebeccapurple;
+ border: 1px solid  rebeccapurple;
+}
+.slideritem:nth-child(3) .sliderprice{
+ color: teal;
+ border: 1px solid  teal;
+}
+.slideritem:nth-child(4) .sliderprice{
+ color: cadetblue;
+ border: 1px solid  cadetblue;
+}
+.slideritem:nth-child(5) .sliderprice{
+ color:rgb(138, 63, 63) ;
+ border: 1px solid rgb(138, 63, 63) ;
+}
+
+/* features */
+
+.features{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+    position: relative;
+}
+.feature{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.icon{
+    width: 50px;
+    height: 50px;
+}
+.featuretitle{
+    font-size: 20px;
+    font-weight: 600;
+    margin: 15px;
+}
+.featuredesc{
+    color: gray;
+    width: 70%;
+    height: 100px;
+}
+
+/*product section*/
+.product{
+    background-color: whitesmoke;
+    height: 100vh;
+    position: relative;
+    clip-path: polygon(0 15%, 100% 0, 100% 100%, 0% 100%);
+}
+.product img{
+    margin-top: 4rem;
+}
+.productdetails{
+    position: absolute;
+    top: 10%;
+    right: 0%;
+    width: 40%;
+    padding: 30px;
+}
+.productitle{
+    font-size: 75px;
+    font-weight: 900;
+}
+.productdesc{
+    font-weight: 24px;
+    color: gray;
+}
+.colors,.sizes{
+    display: flex;
+    margin-bottom: 20px;
+}
+.color{
+    width: 32px;
+    height: 32px;
+    border-radius: 5px;
+    background-color: black;
+    margin-right: 10px;
+    cursor: pointer;
+
+}
+.color:last-child{
+    background-color: darkblue;
+}
+.size{
+    padding: 5px 20px;
+    border: 1px solid black;
+    margin-right: 10px;
+    cursor: pointer;
+    font-size: 20px;
+}
+.productbtn{
+    float: right;
+    padding: 6px 20px;
+    background-color: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: 800;
+  
+   
+}
+.productbtn:hover{
+    background-color: white;
+    color: black;
+    border:1px solid black;
+}
+
+/*payment popup*/
+.payment{
+    width: 500px;
+    height: 500px;
+    background-color: white;
+    position: relative;
+    bottom: 550px;
+    margin: auto;
+    padding: 10px 50px;
+    -webkit-box-shadow: 0px 0px 27px -3px rgba(0,0,0,0.87); 
+    box-shadow: 0px 0px 27px -3px rgba(0,0,0,0.87);
+    display: none;
+   
+}
+.paytitle{
+    font-size: 20px;
+    color: lightgray;
+}
+label{
+    font-size: 14px;
+    font-weight: 300;
+}
+.payintput{
+    padding: 10px;
+    margin: 5px;
+    margin-left: 0px;
+    border:none ;
+    border-bottom: 1px solid black;
+    width: 30rem;
+}
+.card_details{
+    display: flex;
+    gap: 15px;
+}
+.card_details input{
+   width: 123px;
+   
+   
+}
+.btnpay{
+    position: absolute;
+    top: 30.5rem;
+    width: 37.5rem;
+    height: 2rem;
+    right: 0rem;
+    background-color: rgb(26, 181, 26);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+.btnpay:hover{
+    
+    background-color: green;
+
+}
+
+.close{
+    position: absolute;
+    background-color: #656262;
+    color: white;
+    padding: 2px;
+    height: 20px;
+    width: 20px;
+    top: 10px;
+    right: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+.close:hover{
+    background-color: #000000;
+}
+
+/* Class prédéfinie pour js */
+.classPopup{
+    display: block;
+}
+
+
+
+
